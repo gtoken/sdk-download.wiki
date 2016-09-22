@@ -1,6 +1,6 @@
 ## GToken SDKs
 
-This page lists all GToken latest SDKs was accessible for game studios.
+This page lists all GToken latest SDKs for game studios.
 
 
 | Name        | Link           | Note  |
