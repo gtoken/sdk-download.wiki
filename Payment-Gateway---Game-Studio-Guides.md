@@ -1,6 +1,9 @@
 This article helps game studio easily to set up API credentials and deeply understand the response body from GToken Payment Gateway (GPG) callback after payment is processed completely.
+这个文件是为了让游戏厂商了解GToken付费系统，以及如何设立API证件和付费回传。
+
 
 ##I. API credentials##
+##I. API证件##
 
 Regardless of how you connect your website or mobile application to GPG, at minimum you will be required to provide these values to process payments:
 
