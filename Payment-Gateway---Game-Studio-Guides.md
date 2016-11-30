@@ -1,8 +1,8 @@
-This article helps game studio easily to set up API credentials and deeply understand the response body from GToken Payment Gateway (GPP) callback after payment is processed completely.
+This article helps game studio easily to set up API credentials and deeply understand the response body from GToken Payment Gateway (GPG) callback after payment is processed completely.
 
 ##I. API credentials##
 
-Regardless of how you connect your website or mobile application to GPP, at minimum you will be required to provide these values to process payments:
+Regardless of how you connect your website or mobile application to GPG, at minimum you will be required to provide these values to process payments:
 
 * API Key: client-specific public identifier 
 
@@ -45,6 +45,42 @@ First of all, you need to setup you payment callback URL by following these step
 3. Enter your payment callback endpoint in the input next to **Payment Callback Url (POST method)** and click **Update** button
 
 
+Once user did the payment successfully, PGP will send a response throughout your defined endpoint (above steps) by  **POST** method. The response contains the following keys and values:
 
 
+|   | Key        | Value           | Note    |
+| --------------- |:-------------:| ----- | ---- |
+| payment_response      | short_description | Description about ordered items | |
+|      | playtoken | playtoken user pays for items | |
+|      | payment_id | The identifier of payment | |
+|      | created_date | The payment's created date| |
+|      | status | Payment status (Please look at for more details in next part) | |
+|      | status_message| The status's message| |
+| game_item_responses| transaction_id | The identifier of transaction| |
+|      | game_id | The identifier of game in GToken system| |
 
+`
+{
+  "payment_response": {
+    "short_description": "MGT0710",
+    "playtoken": 0.5,
+    "payment_id": "f757e272-07a8-4fe4-8fd8-82284c2227d8",
+    "created_date": "2016-11-28 08:19:10Z",
+    "status": "completed_error",
+    "status_message": ""
+  },
+  "gameitem_responses": [
+    {
+      "transaction_id": 3329,
+      "game_id": "808a4391-4d66-4293-9d2d-06f30d0c5417",
+      "amount": 0.5,
+      "item_name": "MGT0710",
+      "created_date": 1480321150.8414428,
+      "item_id": 409904333,
+      "exchange_option_identifier": "Ming_Gumi_test0710"
+    }
+  ],
+  "success": true,
+  "error_code": "",
+  "message": ""
+}`
