@@ -96,4 +96,4 @@ Json Format
 }
 ```
 
-In term of completed_error status, you can go to admin dashboard and navigate to Studios. After that finding your studio then click ***View callback logs***.
+In term of completed_error status, you can go to admin dashboard and navigate to Studios. After finding your studio then click ***View callback logs***.
