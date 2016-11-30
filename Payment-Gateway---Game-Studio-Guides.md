@@ -54,7 +54,7 @@ Once user did the payment successfully, PGP will send a response throughout your
 |      | playtoken | total playtoken user pays for items | |
 |      | payment_id | The identifier of payment | |
 |      | created_date | The payment's created date| |
-|      | status | Payment status (Please look at for more details in next part) | |
+|      | status | Payment status | completed_error (Success to do they payment but cannot callback to game studio server), completed_ok (Success to do they payment and callback to game studio server) |
 |      | status_message| The status's message| |
 | game_item_responses| transaction_id | The identifier of transaction| |
 |      | game_id | The identifier of game in GToken system| |
