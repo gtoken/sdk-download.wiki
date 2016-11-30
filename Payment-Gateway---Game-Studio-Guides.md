@@ -51,13 +51,14 @@ Once user did the payment successfully, PGP will send a response throughout your
 |   | Key        | Value           | Note    |
 | --------------- |:-------------:| ----- | ---- |
 | payment_response      | short_description | Description about ordered items | |
-|      | playtoken | playtoken user pays for items | |
+|      | playtoken | total playtoken user pays for items | |
 |      | payment_id | The identifier of payment | |
 |      | created_date | The payment's created date| |
 |      | status | Payment status (Please look at for more details in next part) | |
 |      | status_message| The status's message| |
 | game_item_responses| transaction_id | The identifier of transaction| |
 |      | game_id | The identifier of game in GToken system| |
+|      | amount | The playtoken user pays for this transaction| |
 
 `
 {
