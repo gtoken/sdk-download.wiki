@@ -95,3 +95,5 @@ Json Format
   "message": ""
 }
 ```
+
+In term of completed_error status, you can go to admin dashboard and navigate to Studios. After that searching your studio and click ***View callback logs***.
