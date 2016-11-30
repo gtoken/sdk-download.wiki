@@ -42,10 +42,10 @@ First of all, you need to setup you payment callback URL by following these step
 
 2. Navigate to **Studios** then find and edit your studio.
 
-3. Enter your payment callback endpoint in the input next to **Payment Callback Url (POST method)** and click **Update** button
+3. Enter your payment callback endpoint in the input next to **Payment Callback URL (POST method)** and click **Update** button
 
 
-Once user did the payment successfully, GPG will send a request throughout your defined endpoint (above steps) by  **POST** method. The request body contains the following keys and values:
+Once user did the payment successfully, GPG will send a request to your defined endpoint (above steps) by  **POST** method. The request body contains the following keys and values:
 
 
 |   | Key        | Value           | Note    |
