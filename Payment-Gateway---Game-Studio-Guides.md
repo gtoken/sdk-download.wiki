@@ -59,29 +59,39 @@ Once user did the payment successfully, PGP will send a response throughout your
 | game_item_responses| transaction_id | The identifier of transaction| |
 |      | game_id | The identifier of game in GToken system| |
 |      | amount | The playtoken user pays for this transaction| |
+|      | item_name | Then item's name | |
+|      | created_date | The transaction's time span | |
+|      | item_id | The identifier of item in GToken system | |
+|      | exchange_option_identifier | The identifier of item in game studio system | |
+|   success   | | Is payment succeed or not | |
+|   error_code   | | The error code | |
+|   message   | | The error message | |
 
-`
+Json Format
+
+```javascript
 {
   "payment_response": {
-    "short_description": "MGT0710",
-    "playtoken": 0.5,
-    "payment_id": "f757e272-07a8-4fe4-8fd8-82284c2227d8",
+    "short_description": "",
+    "playtoken": 0.0,
+    "payment_id": "",
     "created_date": "2016-11-28 08:19:10Z",
-    "status": "completed_error",
+    "status": "",
     "status_message": ""
   },
   "gameitem_responses": [
     {
-      "transaction_id": 3329,
-      "game_id": "808a4391-4d66-4293-9d2d-06f30d0c5417",
-      "amount": 0.5,
-      "item_name": "MGT0710",
+      "transaction_id": 0000,
+      "game_id": "",
+      "amount": 0.0,
+      "item_name": "",
       "created_date": 1480321150.8414428,
-      "item_id": 409904333,
-      "exchange_option_identifier": "Ming_Gumi_test0710"
+      "item_id": 0000000,
+      "exchange_option_identifier": ""
     }
   ],
   "success": true,
   "error_code": "",
   "message": ""
-}`
+}
+```
