@@ -10,11 +10,11 @@ Regardless of how you connect your website or mobile application to GPG, at mini
 
 * Scope: specify which group of APIs client can access including
 
-+ payment: being accessible for creating payment, checking out order
+       + payment: being accessible for creating payment, checking out order
 
-+ ipay: being accessible for Ipay callback
+       + ipay: being accessible for Ipay callback
 
-+ verify: being accessible for getting payment status, getting payment callback log 
+       + verify: being accessible for getting payment status, getting payment callback log 
 
 Notes: You can choose multiple scopes in one API credential.
 
@@ -45,7 +45,7 @@ First of all, you need to setup you payment callback URL by following these step
 3. Enter your payment callback endpoint in the input next to **Payment Callback Url (POST method)** and click **Update** button
 
 
-Once user did the payment successfully, PGP will send a response throughout your defined endpoint (above steps) by  **POST** method. The response contains the following keys and values:
+Once user did the payment successfully, GPG will send a request throughout your defined endpoint (above steps) by  **POST** method. The request body contains the following keys and values:
 
 
 |   | Key        | Value           | Note    |
@@ -96,4 +96,4 @@ Json Format
 }
 ```
 
-In term of completed_error status, you can go to admin dashboard and navigate to Studios. After that searching your studio and click ***View callback logs***.
+In term of completed_error status, you can go to admin dashboard and navigate to Studios. After that finding your studio then click ***View callback logs***.
