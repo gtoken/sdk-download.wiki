@@ -57,7 +57,7 @@ Once user did the payment successfully, GPG will send a request to your defined 
 |      | playtoken | total playtoken user pays for items | |
 |      | payment_id | The identifier of payment | |
 |      | created_date | The payment's created date| |
-|      | status | Payment status | completed_error (Payment has completed successfully but callback to game studio server failed), completed_ok (Payment has completed successfully and callback to game studio server successful) |
+|      | status | Payment status | <ul><li>completed_error (Payment has completed successfully but callback to game studio server failed)</li><li>completed_ok (Payment has completed successfully and callback to game studio server successful)</li></ul> |
 |      | status_message| The status's message| |
 | game_item_responses| transaction_id | The identifier of transaction| |
 |      | game_id | The identifier of game in GToken system| |
