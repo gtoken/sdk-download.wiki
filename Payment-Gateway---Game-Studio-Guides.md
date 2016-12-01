@@ -52,7 +52,7 @@ Once user did the payment successfully, GPG will send a request to your defined 
 
 
 |   | Key        | Value           | Note    |
-| --------------- | ------------- | ----- | ---- |
+| --- | --- | --------- | --------- |
 | payment_response      | short_description | Description about ordered items | |
 |      | playtoken | total playtoken user pays for items | |
 |      | payment_id | The identifier of payment | |
