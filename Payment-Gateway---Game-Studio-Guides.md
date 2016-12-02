@@ -1,13 +1,11 @@
 This article helps game studio easily to set up API credentials and deeply understand the response body from GToken Payment Gateway (GPG) callback after payment is processed completely.
-这个文件是为了让游戏厂商了解GToken付费系统(GPG)，以及如何设立API证件和付费回传。
 
 
-##I. API credentials API证件##
+##I. API credentials##
 
 Regardless of how you connect your website or mobile application to GPG, at minimum you will be required to provide these values to process payments:
-当你连接GToken付费系统时，你需要以下的数据：
 
-* API Key: client-specific public identifier API 密钥:
+* API Key: client-specific public identifier
 
 * API Secret: client-specific secure identifier that should not be shared - even with us!
 
@@ -21,7 +19,7 @@ Regardless of how you connect your website or mobile application to GPG, at mini
 
 Notes: You can choose multiple scopes in one API credential.
 
-You can locate theses values by following these steps:
+You can locate these values by following these steps:
 
 1. Log into admin dashboard
 
@@ -34,7 +32,7 @@ You can locate theses values by following these steps:
 5. The pop-up will be showed the API Key and API Secret, please save it secretly somewhere and click **OK**
 
 
-Congratulation!!! You owned your first API credentials. 
+Congratulations!!! You owned your first API credentials. 
 
 
 ##II. Payment Gateway Callback##
