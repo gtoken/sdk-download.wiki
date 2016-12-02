@@ -37,7 +37,7 @@ Congratulations!!! You owned your first API credentials.
 
 ##II. Payment Gateway Callback##
 
-First of all, you need to setup you payment callback URL by following these steps
+First of all, you need to setup your payment callback URL by following these steps
 
 1. Log into admin dashboard
 
@@ -60,7 +60,7 @@ Once user did the payment successfully, GPG will send a request to your defined 
 | game_item_responses| transaction_id | The identifier of transaction| |
 |      | game_id | The identifier of game in GToken system| |
 |      | amount | The playtoken user pays for this transaction| |
-|      | item_name | Then item's name | |
+|      | item_name | The item's name | |
 |      | created_date | The transaction's time span | |
 |      | item_id | The identifier of item in GToken system | |
 |      | exchange_option_identifier | The identifier of item in game studio system | |
