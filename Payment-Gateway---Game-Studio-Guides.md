@@ -51,36 +51,37 @@ Once user did the payment successfully, GPG will send a request to your defined 
 
 |   | Key        | Value           | Note    |
 | --- | --- | --------- | --------- |
-| payment_response      | short_description | Description about ordered items | |
-|      | playtoken | total playtoken user pays for items | |
-|      | payment_id | The identifier of payment | |
-|      | created_date | The payment's created date| |
-|      | status | Payment status | <ul><li>completed_error (Payment has completed successfully but callback to game studio server failed)</li><li>completed_ok (Payment has completed successfully and callback to game studio server successful)</li></ul> |
-|      | status_message| The status's message| |
-| game_item_responses| transaction_id | The identifier of transaction| |
+| payment_callback      |  |  | |
+|      | payment_id | the identifier of payment | |
+|      | total_amount | total amount user pays for items | |
+|      | currency | currency that user pays for items | |
+|      | status | payment status | * executed: success to execute payment |
+|      | studio_callback_url| the studio callback url | |
+|      | private_info | the customized information used by game studio to transfer information | |
+|      | created_date | The payment created date in Unix timespan format | |
+| transactions | | | |
+|      | transaction_id | The identifier of transaction| |
 |      | game_id | The identifier of game in GToken system| |
 |      | amount | The playtoken user pays for this transaction| |
 |      | item_name | The item's name | |
 |      | created_date | The transaction's time span | |
 |      | item_id | The identifier of item in GToken system | |
 |      | exchange_option_identifier | The identifier of item in game studio system | |
-|   success   | | Is payment succeed or not | |
-|   error_code   | | The error code | |
-|   message   | | The error message | |
 
 Json Format
 
 ```javascript
 {
-  "payment_response": {
-    "short_description": "",
-    "playtoken": 0.0,
+  "payment_callback": {
     "payment_id": "",
-    "created_date": "2016-11-28 08:19:10Z",
-    "status": "",
-    "status_message": ""
+    "total_amount": 0.0,
+    "currency": "playtoken",
+    "status": "executed",
+    "studio_callback_url" : "",
+    "private_info" : "",
+    "created_date": 1480321150.8414428,
   },
-  "gameitem_responses": [
+  "transactions": [
     {
       "transaction_id": 0000,
       "game_id": "",
@@ -90,10 +91,7 @@ Json Format
       "item_id": 0000000,
       "exchange_option_identifier": ""
     }
-  ],
-  "success": true,
-  "error_code": "",
-  "message": ""
+  ]
 }
 ```
 
