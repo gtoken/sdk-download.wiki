@@ -5,9 +5,11 @@ This page lists all GToken latest SDKs for game studios.
 
 | Name        | Link           | Note  |
 | --------------- |:-------------:| ----- |
-| Android Eclipse SDK      | https://www.dropbox.com/s/adg7eq714tz2ijj/GoPlaySDK.2.0.2.0-AN-eclipse-160905.zip?dl=0 |  |
-| Android SDK      | https://www.dropbox.com/s/mmq8r8pltyhi97i/GoPlaySDK.2.0.1.0-AN.zip?dl=0 |  |
+| Android Eclipse SDK      | https://sdk.playtoken.com/dist/android/GoPlaySDK-Eclipse-2.0.6.0-AN-2016-12-08-NO-IAP.zip |  |
+| Android Eclipse SDK with IAP | https://sdk.playtoken.com/dist/android/GoPlaySDK-Eclipse-2.0.6.0-AN-2016-12-08.zip |  |
+| Android SDK      | https://sdk.playtoken.com/dist/android/GoPlaySDK-2.0.6.0-AN-2016-12-08-NO-IAP.zip |  |
+| Android SDK with IAP | https://sdk.playtoken.com/dist/android/GoPlaySDK-2.0.6.0-AN-2016-12-08.zip |  |
 | Cocos2dx SDK      |  https://www.dropbox.com/s/388af2ntdu9bxjq/GoPlaySDK.2.0.1.1-AC-2.0.1.2-IC-released-2016-09-22-second.zip?dl=0 |  |
-| iOS SDK      | https://www.dropbox.com/s/0vy4zgsslbyeynt/GoPlaySDK-iOS-2.0.2.0-IN-2016-10-05.zip?dl=0 | Updated documentation and sample code |
-| Unity 4.x SDK      | https://www.dropbox.com/s/2txxtrrp2zp0869/Unity3d_4.x-2016-08-25-v2.zip?dl=0 |  |
-|  Unity 4.6 and above SDK | https://www.dropbox.com/s/nlba18c5bcenoty/GoPlaySDK_Unity3d-4.6-or-later-2.0.1.1-AU-2.0.1.2-IU-2016-10-18.zip?dl=0 | Android 2.3 or later, iOS, Android Studio, Eclipse |
+| iOS SDK      | https://sdk.playtoken.com/dist/ios/GoPlaySDK-iOS-2.0.2.0-IN-2016-12-08.zip |  |
+| Unity SDK      | https://sdk.playtoken.com/dist/unity/GoPlaySDK-Unity3d-2.0.5.1-AU-2.0.2.4-IU-2016-12-08-No-IAP.zip | Android 2.3 or later, iOS, Android Studio, Eclipse |
+| Unity SDK with IAP      | https://sdk.playtoken.com/dist/unity/GoPlaySDK-Unity3d-2.0.5.1-AU-2.0.2.4-IU-2016-12-08.zip | Android 2.3 or later, iOS, Android Studio, Eclipse |
