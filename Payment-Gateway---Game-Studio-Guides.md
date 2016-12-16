@@ -98,9 +98,9 @@ Json Format
 In term of completed_error status, you can go to admin dashboard and navigate to Studios. After finding your studio then click ***View callback logs***.
 
 
-##III. APIs ###
+##III. APIs ##
 
-1. Get payment status
+### 1. Get payment status
 
 _ **URL**: /api/v1/payments/get-payment-status
 
