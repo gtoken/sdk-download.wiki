@@ -96,3 +96,62 @@ Json Format
 ```
 
 In term of completed_error status, you can go to admin dashboard and navigate to Studios. After finding your studio then click ***View callback logs***.
+
+
+##III. APIs ###
+
+1. Get payment status
+
+_ **URL**: /api/v1/payments/get-payment-status
+
+_ **Scope**: verify
+
+_ **Response object**
+
+|   | Key        | Value           | Note    |
+| --- | --- | --------- | --------- |
+| payment_response      |  |  | |
+|      | payment_id | the identifier of payment | |
+|      | playtoken | total amount user pays for items | |
+|      | currency | currency that user pays for items | |
+|      | status | payment status | * _completed_ok_: success to execute payment and callback to game studio, _completed_error_: failed to callback to game studio |
+|      | private_info | the customized information used by game studio to transfer information | |
+|      | created_date | The payment created date in Unix timespan format | |
+|      | short_description | The payment's description |
+| gameitem_responses | | | |
+|      | transaction_id | The identifier of transaction| |
+|      | game_id | The identifier of game in GToken system| |
+|      | amount | The playtoken user pays for this transaction| |
+|      | item_name | The item's name | |
+|      | created_date | The transaction's time span | |
+|      | item_id | The identifier of item in GToken system | |
+|      | exchange_option_identifier | The identifier of item in game studio system | |
+
+Json Format:
+
+```javascript
+{
+  "payment_response": {
+    "short_description": "MGT0710",
+    "playtoken": 0.5,
+    "payment_id": "f757e272-07a8-4fe4-8fd8-82284c2227d8",
+    "created_date": 1480321150.8414428,
+    "status": "completed_ok",
+    "private_info": "secret is secret"
+  },
+  "gameitem_responses": [
+    {
+      "transaction_id": 3329,
+      "game_id": "808a4391-4d66-4293-9d2d-06f30d0c5417",
+      "amount": 0.5,
+      "item_name": "MGT0710",
+      "created_date": 1480321150.8414428,
+      "item_id": 409904333,
+      "exchange_option_identifier": "Ming_Gumi_test0710"
+    }
+  ],
+  "success": true,
+  "error_code": "",
+  "message": ""
+}
+```
