@@ -132,13 +132,16 @@ _ **Response object**
 |      | created_date | The transaction's time span | |
 |      | item_id | The identifier of item in GToken system | |
 |      | exchange_option_identifier | The identifier of item in game studio system | |
+| success | the request's status | | |
+| error_code | the error code | | |
+| message | the error message | | |
 
 Json Format:
 
 ```javascript
 {
   "payment_response": {
-    "short_description": "MGT0710",
+    "short_description": "TEST_0710",
     "playtoken": 0.5,
     "payment_id": "f757e272-07a8-4fe4-8fd8-82284c2227d8",
     "created_date": 1480321150.8414428,
@@ -153,7 +156,7 @@ Json Format:
       "item_name": "MGT0710",
       "created_date": 1480321150.8414428,
       "item_id": 409904333,
-      "exchange_option_identifier": "Ming_Gumi_test0710"
+      "exchange_option_identifier": "TEST TEST"
     }
   ],
   "success": true,
