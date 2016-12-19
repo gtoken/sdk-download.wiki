@@ -102,9 +102,15 @@ In term of completed_error status, you can go to admin dashboard and navigate to
 
 ### 1. Get payment status
 
-_ **URL**: /api/v1/payments/get-payment-status
+_ **URL**: /api/v1/payments/get-payment-status-for-studio
 
-_ **Scope**: verify
+_ **Scope**: server-verify
+
+-**Request object**
+
+|   | Key        | Value           | Note    |
+| --- | --- | --------- | --------- |
+|   | payment_id | the identifier of payment | |
 
 _ **Response object**
 
