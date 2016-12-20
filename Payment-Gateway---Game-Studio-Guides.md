@@ -91,7 +91,7 @@ Json Format
       "transaction_id": 0000,
       "game_id": "",
       "amount": 1,
-      "amount_token": "1"
+      "amount_token": 1,
       "item_name": "",
       "created_date": 1480321150.8414428,
       "item_id": 0000000,
@@ -124,7 +124,7 @@ _ **Response object**
 | --- | --- | --------- | --------- |
 | payment_response      |  |  | |
 |      | payment_id | the identifier of payment | |
-|      | amount | total amount user pays for items | |
+|      | amount | total money user pays for items | |
 |      | total_token | total token user pays for items | |
 |      | token | token currency PTK or GTK | |
 |      | currency | currency that user pays for items | |
