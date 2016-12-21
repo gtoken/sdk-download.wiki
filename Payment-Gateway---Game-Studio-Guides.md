@@ -51,77 +51,6 @@ Once user did the payment successfully, GPG will send a request to your defined 
 
 |   | Key        | Value           | Note    |
 | --- | --- | --------- | --------- |
-| payment_callback      |  |  | |
-|      | payment_id | the identifier of payment | |
-|      | total_token | total token user pays for items | |
-|      | token | token currency PTK or GTK | |
-|      | total_amount | total amount user pays for items | |
-|      | currency | currency that user pays for items | |
-|      | status | payment status | * executed: success to execute payment |
-|      | studio_callback_url| the studio callback url | |
-|      | private_info | the customized information used by game studio to transfer information | |
-|      | created_date | The payment created date in Unix timespan format | |
-| transactions | | | |
-|      | transaction_id | The identifier of transaction| |
-|      | game_id | The identifier of game in GToken system| |
-|      | amount_token | The token user pays for this transaction| |
-|      | amount | The money user pays for this transaction| |
-|      | item_name | The item's name | |
-|      | created_date | The transaction's time span | |
-|      | item_id | The identifier of item in GToken system | |
-|      | exchange_option_identifier | The identifier of item in game studio system | |
-
-Json Format
-
-```javascript
-{
-  "payment_callback": {
-    "payment_id": "",
-    "total_token": 1,
-    "total_amount": 1,
-    "token": "PTK",
-    "currency": "USD",
-    "status": "executed",
-    "studio_callback_url" : "",
-    "private_info" : "",
-    "created_date": 1480321150.8414428,
-  },
-  "transactions": [
-    {
-      "transaction_id": 0000,
-      "game_id": "",
-      "amount": 1,
-      "amount_token": 1,
-      "item_name": "",
-      "created_date": 1480321150.8414428,
-      "item_id": 0000000,
-      "exchange_option_identifier": ""
-    }
-  ]
-}
-```
-
-In term of completed_error status, you can go to admin dashboard and navigate to Studios. After finding your studio then click ***View callback logs***.
-
-
-##III. APIs ##
-
-### 1. Get payment status
-
-_ **URL**: /api/v1/payments/get-payment-status-for-studio
-
-_ **Scope**: server-verify
-
--**Request object**
-
-|   | Key        | Value           | Note    |
-| --- | --- | --------- | --------- |
-|   | payment_id | the identifier of payment | |
-
-_ **Response object**
-
-|   | Key        | Value           | Note    |
-| --- | --- | --------- | --------- |
 | payment_response      |  |  | |
 |      | payment_id | the identifier of payment | |
 |      | amount | total money user pays for items | |
@@ -177,3 +106,24 @@ Json Format:
   "message": ""
 }
 ```
+
+In term of completed_error status, you can go to admin dashboard and navigate to Studios. After finding your studio then click ***View callback logs***.
+
+
+##III. APIs ##
+
+### 1. Get payment status for studio
+
+_ **URL**: /api/v1/payments/get-payment-status-for-studio
+
+_ **Scope**: server-verify
+
+-**Request object**
+
+|   | Key        | Value           | Note    |
+| --- | --- | --------- | --------- |
+|   | payment_id | the identifier of payment | |
+
+_ **Response object**
+
+Same to II. Payment Gateway Callback
