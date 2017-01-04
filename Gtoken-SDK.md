@@ -12,4 +12,4 @@ This page lists all GToken latest SDKs for game studios.
 | Cocos2dx SDK      |  https://www.dropbox.com/s/388af2ntdu9bxjq/GoPlaySDK.2.0.1.1-AC-2.0.1.2-IC-released-2016-09-22-second.zip?dl=0 |  |
 | iOS SDK      | http://sdk.playtoken.com/dist/ios/GoPlaySDK-iOS-2.0.3.0-IN-2017-01-03.zip | Fixed: remember login​ |
 | Unity SDK      | http://sdk.playtoken.com/dist/unity/GoPlaySDK-Unity3d-2.0.5.1-AU-2.0.2.4-IU-2017-01-03-NO-IAP.zip | Android 2.3 or later, iOS, Android Studio, Eclipse |
-| Unity SDK with IAP      | sdk.playtoken.com/dist/unity/GoPlaySDK-Unity3d-2.0.5.1-AU-2.0.2.4-IU-2017-01-03.zip | Android 2.3 or later, iOS, Android Studio, Eclipse |
+| Unity SDK with IAP      | http://sdk.playtoken.com/dist/unity/GoPlaySDK-Unity3d-2.0.5.1-AU-2.0.2.4-IU-2017-01-03.zip | Android 2.3 or later, iOS, Android Studio, Eclipse |
