@@ -7,8 +7,8 @@ This page lists all GToken latest SDKs for game studios.
 | --------------- |:-------------:| ----- |
 | Android Eclipse SDK      | http://sdk.playtoken.com/dist/android/GoPlaySDK-Eclipse-2.0.9.0-AN-2017-03-21-NO-IAP.zip |  |
 | Android Eclipse SDK with IAP | http://sdk.playtoken.com/dist/android/GoPlaySDK-Eclipse-2.0.9.0-AN-2017-03-21.zip |  |
-| Android SDK      | http://sdk.playtoken.com/dist/android/GoPlaySDK-2.1.9.0-NO-IAP.zip |  |
-| Android SDK with IAP | http://sdk.playtoken.com/dist/android/GoPlaySDK-2.1.9.0.zip |  |
+| Android SDK      | http://sdk.playtoken.com/dist/android/GoPlaySDK-2.1.9.0-NO-IAP.zip | http://sdk.playtoken.com/dist/android/Migrating%20from%20version%202.0.8.x%20to%202.0.9.x_2.1.9.x%20and%20higher.pdf |
+| Android SDK with IAP | http://sdk.playtoken.com/dist/android/GoPlaySDK-2.1.9.0.zip | http://sdk.playtoken.com/dist/android/Migrating%20from%20version%202.0.8.x%20to%202.0.9.x_2.1.9.x%20and%20higher.pdf |
 | Cocos2dx SDK      |  http://sdk.playtoken.com/dist/cocos/GoPlaySDK-Coco2dx-v2.x.v3.x-NO-IAP-2017-03-06.zip |  |
 | Cocos2dx SDK with IAP | http://sdk.playtoken.com/dist/cocos/GoPlaySDK-Coco2dx-v2.x.v3.x-IAP-2017-03-03.zip |  |
 | iOS SDK      | http://sdk.playtoken.com/dist/ios/GoPlaySDK-iOS-2.0.3.0-IN-2017-03-21.zip |  |
